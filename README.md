@@ -32,7 +32,7 @@ This module embeds the Asyntai chatbot on your Joomla site and provides a simple
 10. You’re all set. The chatbot script is now enabled on your site. To configure your chatbot, visit [asyntai.com/dashboard](https://asyntai.com/dashboard)
 
 ## Alternative installation
-You can still use Asyntai even without the plugin via manually inserting JavaScript snippet from [asyntai.com/dashboard](https://asyntai.com/dashboard))
+You can still use Asyntai even without the plugin via manually inserting JavaScript snippet from [asyntai.com/dashboard](https://asyntai.com/dashboard)
 
 Don't have an account yet? Create a free Asyntai account at [asyntai.com/auth](https://asyntai.com/auth)
 
