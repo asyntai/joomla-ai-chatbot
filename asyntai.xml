@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="plugin" version="3.0" group="system" method="upgrade">
+    <name>Asyntai - AI chatbot</name>
+    <author>Asyntai</author>
+    <creationDate>2025-09-26</creationDate>
+    <authorEmail>support@asyntai.com</authorEmail>
+    <authorUrl>https://asyntai.com/</authorUrl>
+    <copyright>(c) Asyntai</copyright>
+    <license>GPL-2.0-or-later</license>
+
+    <version>1.0.0</version>
+    <description>Asyntai - AI Chatbot</description>
+
+    <files>
+        <filename plugin="asyntai">asyntai.php</filename>
+        <filename>script.php</filename>
+        <folder>language</folder>
+    </files>
+
+    <languages>
+        <language tag="en-GB">language/en-GB/plg_system_asyntai.ini</language>
+        <language tag="en-GB">language/en-GB/plg_system_asyntai.sys.ini</language>
+    </languages>
+
+    <updateservers>
+        <server type="extension" priority="1" name="Asyntai Update Server">https://asyntai.com/updates/joomla4.xml</server>
+    </updateservers>
+</extension>
+
+
